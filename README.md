@@ -1,6 +1,6 @@
 # SGE SEDUC-TO: skill de lançamentos
 
-Skill para Claude que orienta o lançamento no SGE da SEDUC-TO (Tocantins): frequência diária, conteúdo aplicado e planejamento das eletivas (ementa e plano de aula mensal).
+Skill para Claude que orienta o lançamento no SGE da SEDUC-TO (Tocantins): frequência diária, conteúdo aplicado (inclui Biologia e Práticas Experimentais), planejamento das eletivas (ementa e plano de aula mensal) e notas do bimestre.
 
 ## Como usar
 
@@ -9,7 +9,7 @@ Skill para Claude que orienta o lançamento no SGE da SEDUC-TO (Tocantins): freq
 
 ## Versão
 
-1.0 · 05/11/2026. Versão genérica: os dados da escola e das turmas foram removidos.
+1.5 · 24/11/2026. Versão genérica: os dados da escola e das turmas foram removidos.
 
 ## Aviso
 
