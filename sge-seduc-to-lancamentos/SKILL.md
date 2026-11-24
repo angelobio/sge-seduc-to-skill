@@ -75,9 +75,9 @@ Turmas de Estudo Orientado (Itinerário Formativo, ex.: 33.03/EM.INT-ANL):
 - Mapa de Registros: dias em vermelho são pendentes, verdes concluídos e azuis futuros ou de hoje. O contador de cada mês ("X de Y registrados") mostra quantos horários já foram lançados.
 - Alerta "Não é possível lançar conteúdo aplicado, pois a data escolhida é maior que a data atual": redigite a data, confira e siga. Em 2026 o alerta apareceu uma vez para 04/11 e não alterou os dados.
 - Se o navegador não responder (tempo esgotado ou janela coberta), não repita a ação às cegas: leia a página com get_page_text, confira o que foi salvo e só então continue.
-### 2.1 Conteúdo aplicado de Biologia e Práticas Experimentais (turmas regulares)
+### 2.1 Conteúdo aplicado de Biologia, Física, Química e suas Práticas Experimentais (turmas regulares)
 
-Vale para as turmas regulares (etiqueta Escolarização) e a mesma lógica serve para Física e Química. Primeiro teste feito com Práticas Experimentais de Biologia.
+Vale para as turmas regulares (etiqueta Escolarização) e para os três componentes da área: Biologia, Física e Química, cada um com a sua Prática Experimental. A lógica é a mesma nos três; os exemplos abaixo usam Biologia. Primeiro teste feito com Práticas Experimentais de Biologia.
 
 **Descobrir o que falta lançar:**
 1. Listagem de Registros, filtro Componente Curricular (o seletor traz Todos e cada componente do professor) e Mostrar 100 registros. Leia o texto da página: o último registro é o mais recente da lista.
@@ -88,11 +88,11 @@ Vale para as turmas regulares (etiqueta Escolarização) e a mesma lógica serve
 
 **Campos do formulário, na ordem que funcionou:**
 1. Data da Aula (ddmmaaaa + Tab). O formulário demora 2 a 3 segundos para carregar os demais campos.
-2. Componente Curricular (por exemplo PRÁTICAS EXPERIMENTAIS - BIOLOGIA ou BIOLOGIA).
+2. Componente Curricular (a disciplina ou a sua Prática: BIOLOGIA, FÍSICA, QUÍMICA, PRÁTICAS EXPERIMENTAIS - BIOLOGIA, PRÁTICAS EXPERIMENTAIS - FÍSICA ou PRÁTICAS EXPERIMENTAIS - QUÍMICA).
 3. Horário (seleção; clique na etiqueta do horário).
-4. Esse conteúdo aplicado é interdisciplinar?: ligar para Sim. O SGE mostra "Aguarde..." por um instante; só depois libera o Componente Curricular Associado. Em Práticas de Biologia, o associado é BIOLOGIA. Em Biologia, o associado é PRÁTICAS EXPERIMENTAIS - BIOLOGIA (orientação do professor, ainda não testada).
+4. Esse conteúdo aplicado é interdisciplinar?: ligar para Sim. O SGE mostra "Aguarde..." por um instante; só depois libera o Componente Curricular Associado. Regra: a Prática é associada à sua disciplina e a disciplina à sua Prática (Prática de Biologia com BIOLOGIA; Biologia com PRÁTICAS EXPERIMENTAIS - BIOLOGIA; o mesmo para Física e Química). Testado só em Prática de Biologia; as demais combinações seguem a orientação do professor.
 5. Habilidades (BNCC comum): clique no campo, digite o código (ex.: EM13CNT202), espere a opção aparecer e clique nela. A busca funciona nestes componentes (o bug é só do Estudo Orientado).
-6. OUTROS abaixo de Habilidades: colar a habilidade da BNCC Computação (ex.: (EM13CO22) texto completo). Só nas Práticas; a Biologia não tem coluna de Computação no arquivo.
+6. OUTROS abaixo de Habilidades: colar a habilidade da BNCC Computação (ex.: (EM13CO22) texto completo). Só nas Práticas; as disciplinas (Biologia, Física, Química) não têm coluna de Computação no arquivo.
 7. Objeto de Conhecimento: o campo de busca é bugado; escrever sempre no OUTROS que fica logo abaixo dele.
 8. Atividades/Observações: descrição da atividade do dia, copiada do arquivo.
 9. Antes de digitar em cada caixa de texto, clique nela e tecle Ctrl+A. Role o formulário com o cursor na margem esquerda.
@@ -241,7 +241,7 @@ Em telas fora deste guia, descreva ao professor o que aparece e confirme antes d
 
 ## Histórico de versões
 
-- **1.5 · 24/11/2026** · Conteúdo aplicado de Biologia e Práticas Experimentais nas turmas regulares (seção 2.1): como achar o último registro e os dias pendentes, campos extras (interdisciplinar e componente associado), habilidade BNCC comum pela busca, BNCC Computação em Outros, objeto sempre no Outros, ordem do formulário e conferência pela Listagem.
+- **1.5 · 24/11/2026** · Conteúdo aplicado de Biologia, Física, Química e das Práticas Experimentais nas turmas regulares (seção 2.1): como achar o último registro e os dias pendentes, campos extras (interdisciplinar e componente associado), habilidade BNCC comum pela busca, BNCC Computação em Outros, objeto sempre no Outros, ordem do formulário e conferência pela Listagem.
 - **1.4 · 10/11/2026** · Estudo Orientado: dias de aula variam por turma; horários mudam por data (33.03: a partir de 30/09); Listagem e Resumo de Registros descritos (valem para todas as disciplinas); alerta de data; redação literal das habilidades.
 - **1.3 · 10/11/2026** · Estudo Orientado: ordem do formulário (componente e horário antes dos textos, pois a escolha apaga o que foi digitado), dropdown de componente que exige nova tentativa, Ctrl+A antes de digitar, conferência pela Listagem com filtro de datas, e cuidado com janela coberta.
 - **1.2 · 10/11/2026** · Conteúdo Aplicado em Estudo Orientado: campo "Habilidades" com bug, texto colado em "Outros"; "Objetos de Conhecimento" também em "Outros"; 3 aulas por dia; lançamento limitado ao período pedido pelo professor.
