@@ -1,11 +1,11 @@
 ---
 name: sge-seduc-to-lancamentos
-description: Lança no SGE da SEDUC-TO frequência diária, conteúdo aplicado, planejamento das eletivas (ementa e plano mensal) e notas do bimestre. Use quando o professor pedir para lançar faltas, conteúdos, planejamentos ou notas no SGE.
+description: Lança no SGE da SEDUC-TO frequência diária e mensal em lote, conteúdo aplicado a partir de planos existentes, planejamento das eletivas e notas do bimestre. Compatível com fluxos de navegador do Claude e ChatGPT Work. Use quando o professor pedir para lançar faltas, conteúdos, planejamentos ou notas no SGE.
 ---
 
 # Lançamentos no SGE da SEDUC-TO
 
-**Versão 1.5 · 24/11/2026**
+**Versão 1.6 · 03/12/2026**
 Guia genérico para professores da rede estadual de Tocantins (SEDUC-TO).
 Sistema: https://sge.seduc.to.pontoid.com.br/
 
@@ -16,7 +16,7 @@ Este guia mostra como lançar frequência diária, conteúdo aplicado, o planeja
 2. **Confira a turma antes de tudo.** O seletor Turma traz a turma regular (ex.: 13.04/EM.INT-ANL - Integral, etiqueta Escolarização) e a eletiva com o mesmo número (opção [Diversificada] com o nome da eletiva, etiqueta Diversificada). São registros diferentes.
 3. **Salve item por item.** Se a conexão cair com um formulário aberto, o que não foi salvo se perde. Depois de salvar aparece "Sucesso!"; clique em OK antes de seguir.
 4. **Não exclua e não envie sem pedido.** Salvar faz parte do lançamento pedido. Excluir e enviar (submeter) planejamentos são decisões do professor.
-5. **Opção que não existe no SGE:** escolha a mais próxima e registre a escolha no resumo final. O professor prefere isso a interromper o trabalho.
+5. **Opção que não existe no SGE:** procure o campo Outros quando apropriado. Não substitua códigos curriculares nem fatos sem confirmação; sinalize divergências no resumo.
 6. **Ritmo:** depois que o professor aprovar o conteúdo, siga até o fim sem pedir licença a cada etapa.
 7. **Textos:** transcreva fielmente o material do professor, sem travessão (use dois-pontos, vírgula ou ponto) e sem marcações de markdown (asteriscos, cerquilhas, [x]), porque os campos do SGE aceitam só texto simples.
 
@@ -34,7 +34,7 @@ Este guia mostra como lançar frequência diária, conteúdo aplicado, o planeja
 4. Todos começam com **P**. Para lançar falta, clique no P do estudante: vira **F**. Um novo clique volta para P.
 5. **J** (justificativa) é lançada pela assistente social, não pelo professor. Não marque J.
 6. A linha Ações Gerais aplica P à coluna inteira.
-7. Dia com mais de uma aula: marque a falta em cada coluna em que o estudante faltou. Se o professor não especificar, marque em todas as aulas do dia e avise no resumo.
+7. Dia com mais de uma aula: marque a falta em cada coluna em que o estudante faltou. Se o professor não especificar quais horários, confirme antes de marcar.
 8. **Nomes:** o professor costuma dar só o primeiro nome, às vezes com outra grafia (ex.: Tiago para Thiago). Leia a lista inteira pelo texto da página, localize cada estudante e, havendo dois candidatos, pergunte antes de marcar.
 9. **Clique que não registra:** clique, espere 1 a 2 segundos e confira. Se continuar P, clique uma vez e confira de novo. Evite cliques seguidos, porque o segundo clique registrado desfaz o primeiro.
 10. Antes de salvar, confira que só os estudantes indicados estão com F.
@@ -232,7 +232,31 @@ Esta seção fica para o professor preencher com os dados da própria escola ant
 - Eletivas: nome da eletiva (componente ELETIVAS - 40H), opção [Diversificada] de cada turma, código da turma e horários.
 - Turmas regulares no seletor: as turmas da escola, com etiqueta e horário.
 
-## 8. Ainda não coberto
+## 8. Melhorias validadas no ChatGPT Work
+
+### Frequência em lote pelo Diário de Classe
+1. Selecionar a turma e o componente corretos (nas turmas diversificadas, confirmar o nome do projeto e a unidade curricular).
+2. Abrir Frequência > Diário de Classe. Marcar **Somente Frequência Não Concluída** e clicar em Gerar para identificar as datas pendentes.
+3. Conferir os meses e o intervalo solicitado. Selecionar um mês por vez, gerar novamente e verificar que a tabela corresponde ao mês escolhido.
+4. Usar **Informar todos como presentes** somente quando o professor confirmar que todos os estudantes abrangidos estavam presentes nas aulas pendentes e quando a operação não sobrescrever registros existentes. O filtro mensal evita o erro de solicitação de data inicial no preenchimento em lote.
+5. Confirmar a operação, aguardar “As presenças foram preenchidas”, fechar o aviso e conferir novamente o relatório. A ausência de datas vencidas na listagem filtrada constitui evidência de conclusão. Datas futuras podem aparecer no relatório; não registrar antecipadamente.
+6. Em casos de exceções individuais ou registros parcialmente preenchidos, usar Frequência Diária, selecionar a data, conferir estudantes e horários, manter os estados previamente registrados e aplicar apenas as alterações explicitamente confirmadas pelo professor. Nunca inferir faltas a partir de um padrão histórico sem confirmação de identidade e datas. Não alterar faltas justificadas ou abonos sem autorização. Confirmar o salvamento e auditar novamente no Diário de Classe.
+
+### Conteúdo aplicado a partir do planejamento existente
+1. Abrir Planejamento > Plano de Aula, pesquisar e localizar o mês/componente/turma. Consultar habilidades, objetos de conhecimento e metodologias do planejamento sem modificá-lo.
+2. Abrir Conteúdo Aplicado > Mapa de Registros e Resumo de Registros. Identificar dias pendentes por componente e horário, distinguindo aulas futuras e disciplinas diferentes. Consultar Listagem de Registros para verificar a sequência didática e evitar duplicidade.
+3. Cruzar conteúdo planejado com o que o professor confirma ter sido realmente ministrado. Um plano não comprova a realização de uma aula. Se faltar plano ou informação, sinalizar e pedir confirmação antes de registrar.
+4. Adicionar: data, componente curricular, horário(s), depois habilidades e objeto de conhecimento. Selecionar a habilidade cadastrada correspondente ao plano; selecionar o objeto cadastrado quando aplicável e usar Outros para detalhar o tema. Em História, esse fluxo foi validado no seletor curricular.
+5. Em aulas geminadas, selecionar ambos os horários em um registro apenas quando o conteúdo for o mesmo. Não usar multiturma sem confirmar as turmas, horários e conteúdos.
+6. Em Estudo Orientado, usar o roteiro bimestral fornecido pelo professor e os últimos registros. Quando as habilidades/objetos não estiverem disponíveis na lista, usar os respectivos campos Outros, identificando código e texto do roteiro. Não inventar atividades ou metodologias realizadas; deixar observações opcionais vazias quando não confirmadas.
+7. Salvar e aguardar “Dados salvos com sucesso”. Após fechar o aviso, aguardar a atualização do mapa/listagem antes de concluir que o registro ficou pendente; não repetir o lançamento enquanto a atualização estiver em andamento. Conferir o dia, componente e horários no mapa e na listagem. Se um dia contiver várias disciplinas, verificar a pendência por componente, não apenas pela cor.
+8. Relatar o que foi salvo, o que permanece pendente, escolhas feitas e eventuais limitações. Não alterar notas, presenças e planejamentos quando o pedido for somente de conteúdo.
+
+### Compatibilidade com ChatGPT Work
+Utilizar o navegador disponibilizado pelo ambiente e permitir que o professor faça a autenticação no SGE. A skill é um guia de operação, não um programa nem uma API. Usar os controles visíveis e verificar o estado da tela após mudanças, evitando cliques por coordenadas quando houver controles identificáveis. Não armazenar senhas nem consultar dados fora do escopo. Não publicar dados de estudantes, identificadores internos, imagens de diários ou informações privadas.
+
+
+## 9. Ainda não coberto
 
 - Planejamento das disciplinas da Base (turmas regulares).
 - Parecer e Tarefas.
@@ -240,6 +264,8 @@ Esta seção fica para o professor preencher com os dados da própria escola ant
 Em telas fora deste guia, descreva ao professor o que aparece e confirme antes de salvar.
 
 ## Histórico de versões
+
+- **1.6 · 03/12/2026** · Frequência mensal em lote, confirmação de exceções individuais, conteúdo aplicado a partir dos planos existentes, História, Estudo Orientado e Projetos Integradores; verificação pós-salvamento no ChatGPT Work. Contribuição e validação prática: Professor Nilo Freitas.
 
 - **1.5 · 24/11/2026** · Conteúdo aplicado de Biologia, Física, Química e das Práticas Experimentais nas turmas regulares (seção 2.1): como achar o último registro e os dias pendentes, campos extras (interdisciplinar e componente associado), habilidade BNCC comum pela busca, BNCC Computação em Outros, objeto sempre no Outros, ordem do formulário e conferência pela Listagem.
 - **1.4 · 10/11/2026** · Estudo Orientado: dias de aula variam por turma; horários mudam por data (33.03: a partir de 30/09); Listagem e Resumo de Registros descritos (valem para todas as disciplinas); alerta de data; redação literal das habilidades.
