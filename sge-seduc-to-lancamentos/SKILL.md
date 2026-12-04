@@ -5,7 +5,7 @@ description: Lança no SGE da SEDUC-TO frequência diária, conteúdo aplicado, 
 
 # Lançamentos no SGE da SEDUC-TO
 
-**Versão 1.5 · 24/11/2026**
+**Versão 1.7 · 04/12/2026**
 Guia genérico para professores da rede estadual de Tocantins (SEDUC-TO).
 Sistema: https://sge.seduc.to.pontoid.com.br/
 
@@ -39,6 +39,22 @@ Este guia mostra como lançar frequência diária, conteúdo aplicado, o planeja
 9. **Clique que não registra:** clique, espere 1 a 2 segundos e confira. Se continuar P, clique uma vez e confira de novo. Evite cliques seguidos, porque o segundo clique registrado desfaz o primeiro.
 10. Antes de salvar, confira que só os estudantes indicados estão com F.
 11. Salvar (fim da lista). Mensagem esperada: "Frequência salva com sucesso!".
+### 1.1 Frequência em lote (presença para todos) pelo Diário de Classe
+
+Use quando o professor pedir presença para todos os estudantes em todos os dias pendentes de um período.
+
+1. Selecione a turma e abra Frequência › Diário de Classe.
+2. Escolha o Componente Curricular (ex.: ESTUDO ORIENTADO) e, em Mês, o mês a conferir. Clique em **Gerar** e desça a tela até a grade.
+3. Leia as colunas de dia: **verde** = frequência concluída; **vermelho** = frequência não concluída (pendente). Legenda na própria tela: presença "*", falta "F", abono "A", falta justificada "J".
+4. Trocar de mês: role ao topo, clique em Mês, digite o nome do mês, tecle Enter e clique em Gerar de novo (a grade não recarrega sozinha). Confira cada mês pedido, um por vez, com captura de tela.
+5. Regra do professor: havendo um ou mais dias vermelhos **já ocorridos**, clique em **Informar todos como presentes** (botão logo acima da grade) para lançar presença para todos.
+6. **Dia futuro não se lança.** Dias que ainda não aconteceram também aparecem em vermelho. O botão age sobre a grade do mês, então, se os únicos dias vermelhos forem futuros, não clique: avise o professor e deixe para depois da data. Compare sempre com a data de hoje antes de clicar.
+7. Estudantes com status especial (ex.: Decisão Judicial) aparecem com "-" nas colunas e não recebem marcação.
+8. Depois de clicar, gere o mês de novo e confira que as colunas passaram a verde.
+9. O Diário vale só para a turma e o componente abertos. Outras turmas ou componentes exigem repetir o roteiro.
+
+Teste de 04/12/2026 (turma de Estudo Orientado): outubro e novembro já estavam todos em verde; em dezembro só os dias futuros estavam em vermelho, então nada foi lançado.
+
 ## 2. Conteúdo aplicado
 
 1. Selecione a turma (na eletiva, a opção [Diversificada]).
@@ -192,7 +208,12 @@ Ordem que funcionou: as Ementas primeiro, depois os planos de uma turma (agosto 
 
 ## 4.1 Notas do bimestre (média bimestral)
 
-Use a turma regular (não a eletiva diversificada). Caminho: Turma > Notas (ou Avaliação > Notas da Avaliação).
+Use a turma regular (não a eletiva diversificada).
+
+**REGRA: nota só se altera em Avaliação > Notas das Avaliações.** O menu Notas serve apenas para VER (conferir AS1, AS2, AF e a média de cada bimestre de uma vez). O SGE deixa digitar na célula e até salvar, mas o valor volta ao anterior, porque a nota do bimestre é calculada a partir das avaliações. Nunca corrija nota digitando no menu Notas. Para corrigir: Avaliação > Notas das Avaliações, escolha o Período (bimestre) e o Componente Curricular (BIOLOGIA), altere a nota na coluna NT do estudante, Salvar notas das avaliações > Sim > OK. Depois volte ao menu Notas só para conferir.
+
+**Revisão de notas (conferência com a planilha):** leia o menu Notas de BIOLOGIA de cada turma (uma leitura traz os bimestres todos; o SGE lista também transferidos e cancelados, com nomes às vezes escritos diferente da planilha). Compare com a Média Bimestral da planilha, aponte as diferenças ao professor e só então corrija, pela Avaliação, conforme o critério dele (ex.: manter a maior).
+
 
 **Lançar as notas no SGE:**
 1. Em Avaliação > Notas da Avaliação, escolha o Período (bimestre) e o Componente Curricular (a disciplina da base, ex.: BIOLOGIA, nunca PRÁTICAS EXPERIMENTAIS).
@@ -241,6 +262,8 @@ Em telas fora deste guia, descreva ao professor o que aparece e confirme antes d
 
 ## Histórico de versões
 
+- **1.7 · 04/12/2026** · Frequência em lote pelo Diário de Classe (seção 1.1): leitura de verde e vermelho, troca de mês, botão Informar todos como presentes e regra de não lançar em dias futuros.
+- **1.6 · 01/12/2026** · Notas: o menu Notas é só para ver; alterações digitadas ali são salvas mas voltam ao valor anterior. Correção de nota é feita em Avaliação > Notas das Avaliações (período, componente, coluna NT). Incluído o roteiro de revisão de notas planilha x SGE.
 - **1.5 · 24/11/2026** · Conteúdo aplicado de Biologia, Física, Química e das Práticas Experimentais nas turmas regulares (seção 2.1): como achar o último registro e os dias pendentes, campos extras (interdisciplinar e componente associado), habilidade BNCC comum pela busca, BNCC Computação em Outros, objeto sempre no Outros, ordem do formulário e conferência pela Listagem.
 - **1.4 · 10/11/2026** · Estudo Orientado: dias de aula variam por turma; horários mudam por data (33.03: a partir de 30/09); Listagem e Resumo de Registros descritos (valem para todas as disciplinas); alerta de data; redação literal das habilidades.
 - **1.3 · 10/11/2026** · Estudo Orientado: ordem do formulário (componente e horário antes dos textos, pois a escolha apaga o que foi digitado), dropdown de componente que exige nova tentativa, Ctrl+A antes de digitar, conferência pela Listagem com filtro de datas, e cuidado com janela coberta.
